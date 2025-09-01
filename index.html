@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mighty Demolex Publishers — Home</title>
+    <meta
+      name="description"
+      content="Mighty Demolex Publishers — Quality, curriculum-aligned educational publishing for Nigeria and beyond."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <!-- Header / Navbar -->
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="logo" href="index.html">
+          <img
+            src="mdp-logo-new-min.jpg"
+            alt="Mighty Demolex Publishers logo"
+          />
+          <span>Mighty Demolex</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <ul class="nav-links">
+          <li><a class="active" href="index.html">Home</a></li>
+          <li class="has-dropdown">
+            <a href="services.html">Services</a>
+            <ul class="dropdown">
+              <li><a href="services.html#publishing">Publishing</a></li>
+              <li>
+                <a href="services.html#editing">Editing &amp; Proofreading</a>
+              </li>
+              <li>
+                <a href="services.html#printing">Printing &amp; Distribution</a>
+              </li>
+              <li>
+                <a href="services.html#assessments">Assessment Materials</a>
+              </li>
+            </ul>
+          </li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li class="has-dropdown">
+            <a href="about.html">About</a>
+            <ul class="dropdown">
+              <li><a href="team.html">Our Team</a></li>
+              <li><a href="branches.html">Branches</a></li>
+            </ul>
+          </li>
+          <li><a class="btn btn-small" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="hero-inner container">
+        <h1>Bringing Stories to Life</h1>
+        <p>
+          Quality, curriculum-aligned educational publishing for Nigeria and
+          beyond.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="products.html">Explore Products</a>
+          <a class="btn btn-ghost" href="services.html">Our Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="features container">
+      <h2 class="section-title">Why Choose Us</h2>
+      <div class="grid three">
+        <article class="card feature">
+          <h3>Curriculum-Aligned</h3>
+          <p>
+            All materials are developed to align with Nigeria’s educational
+            standards.
+          </p>
+        </article>
+        <article class="card feature">
+          <h3>Experienced Editors</h3>
+          <p>
+            Seasoned editors and proofreaders ensure clarity, accuracy, and
+            quality.
+          </p>
+        </article>
+        <article class="card feature">
+          <h3>Nationwide Distribution</h3>
+          <p>Efficient printing and distribution channels across Nigeria.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="container">
+      <h2 class="section-title">Featured Products</h2>
+      <div class="grid three">
+        <a class="card product" href="products.html#workbooks">
+          <img src="assets/book1.jpg" alt="Workbook cover placeholder" />
+          <div class="product-info">
+            <h3>Primary Workbooks</h3>
+            <p>Engaging termly and sessional assessments for primary levels.</p>
+          </div>
+        </a>
+        <a class="card product" href="products.html#series">
+          <img src="assets/book2.jpg" alt="Series cover placeholder" />
+          <div class="product-info">
+            <h3>Series &amp; Readers</h3>
+            <p>Story books and readers that inspire a love for learning.</p>
+          </div>
+        </a>
+        <a class="card product" href="products.html#teachers">
+          <img src="assets/book3.jpg" alt="Teacher guide placeholder" />
+          <div class="product-info">
+            <h3>Teacher Guides</h3>
+            <p>
+              Supporting educators with clear lesson structures and solutions.
+            </p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="container cta-inner">
+        <h2>Have a manuscript or need assessment materials?</h2>
+        <p>
+          Talk to our publishing team. We’ll guide you from draft to
+          distribution.
+        </p>
+        <a class="btn" href="contact.html">Get in Touch</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>Mighty Demolex Publishers</h4>
+          <p>Ilorin, Kwara State, Nigeria</p>
+          <p>
+            <a href="tel:+2347035866980">+234 703 586 6980</a> •
+            <a href="mailto:info@mightydemolexpublishers.com"
+              >info@mightydemolexpublishers.com</a
+            >
+          </p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Newsletter</h4>
+          <form
+            class="newsletter"
+            onsubmit="event.preventDefault(); alert('Subscribed!');"
+          >
+            <label for="email" class="sr-only">Email</label>
+            <input id="email" type="email" placeholder="Your email" required />
+            <button class="btn btn-small" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2025 Mighty Demolex Publishers. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
